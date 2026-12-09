@@ -158,6 +158,16 @@ export const AVAILABLE_MODELS: readonly AvailableModel[] = [
     capabilities: ["inputs", "4k"],
   },
   {
+    id: "black-forest-labs/flux-3.1",
+    label: "FLUX 3.1",
+    capabilities: ["inputs", "4k"],
+  },
+  {
+    id: "black-forest-labs/flux-3.1-fast",
+    label: "FLUX 3.1 Fast",
+    capabilities: ["inputs", "4k"],
+  },
+  {
     id: "black-forest-labs/flux-3-klein",
     label: "FLUX.3 Klein",
     capabilities: ["inputs", "4k"],
@@ -283,6 +293,16 @@ export const AVAILABLE_MODELS: readonly AvailableModel[] = [
     capabilities: ["inputs"],
   },
   {
+    id: "microsoft/mai-image-2.7",
+    label: "MAI Image 2.7",
+    capabilities: ["inputs"],
+  },
+  {
+    id: "microsoft/mai-image-2.7-flash",
+    label: "MAI Image 2.7 Flash",
+    capabilities: ["inputs"],
+  },
+  {
     id: "minimax/h3",
     label: "MiniMax H3",
     capabilities: ["inputs"],
@@ -355,6 +375,11 @@ export const AVAILABLE_MODELS: readonly AvailableModel[] = [
   {
     id: "google/gemini-nano-banana-2.1",
     label: "Gemini Nano Banana 2.1",
+    capabilities: ["inputs", "4k"],
+  },
+  {
+    id: "google/gemini-nano-banana-3",
+    label: "Gemini Nano Banana 3",
     capabilities: ["inputs", "4k"],
   },
   {

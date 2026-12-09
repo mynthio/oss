@@ -667,6 +667,8 @@ Current model IDs include:
 - `black-forest-labs/flux.2-max`
 - `black-forest-labs/flux.2-klein-4b`
 - `black-forest-labs/flux-3`
+- `black-forest-labs/flux-3.1`
+- `black-forest-labs/flux-3.1-fast`
 - `bria/fibo-edit-2.0`
 - `bria/fibo-edit`
 - `bria/fibo-generate-2.0`
@@ -676,6 +678,7 @@ Current model IDs include:
 - `google/gemini-3.1-flash-image`
 - `google/gemini-3-pro-image-preview`
 - `google/gemini-nano-banana-2.1`
+- `google/gemini-nano-banana-3`
 - `imagineart/imagineart-1.5-pro`
 - `imagineart/imagineart-2.0`
 - `ideogram/ideogram-4.5`
@@ -693,6 +696,8 @@ Current model IDs include:
 - `luma/uni-1`
 - `luma/uni-1-max`
 - `meta/muse-image`
+- `microsoft/mai-image-2.7`
+- `microsoft/mai-image-2.7-flash`
 - `minimax/h3-image`
 - `minimax/h3-image-highspeed`
 - `openmoss-team/moss-image`

@@ -87,3 +87,11 @@ Important:
 - Commit messages follow Conventional Commits
 - User-facing changes include docs/README updates when needed
 - Breaking changes are clearly marked
+
+## Claude Code plugin
+
+The plugin in `plugins/mynth` keeps its own copy of the `mynth` skill, so that installing it copies only that folder. After changing `skills/mynth`:
+
+1. Copy it over: `rm -rf plugins/mynth/skills/mynth && cp -R skills/mynth plugins/mynth/skills/`
+2. Bump `version` in `plugins/mynth/.claude-plugin/plugin.json`. Without a new version, `claude plugin update` treats installed copies as current.
+3. Check it: `claude plugin validate --strict ./plugins/mynth`

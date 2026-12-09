@@ -25,6 +25,21 @@ claude mcp add --transport http mynth https://api.mynth.io/mcp
 
 Setup for other clients and the tool list: [mynth.io/docs/sdks/agents/mcp](https://mynth.io/docs/sdks/agents/mcp).
 
+## Claude Code plugin
+
+The [`mynth` plugin](./plugins/mynth) bundles the MCP server with the `mynth` skill. In Claude Code:
+
+```text
+/plugin install mynth --marketplace mynthio/oss
+```
+
+On Claude Code older than 2.1.275, add the marketplace first:
+
+```bash
+claude plugin marketplace add mynthio/oss
+claude plugin install mynth@mynth
+```
+
 ## Examples
 
 | Example                                                                         | Description                                                          |

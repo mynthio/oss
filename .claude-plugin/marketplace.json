@@ -1,0 +1,15 @@
+{
+  "name": "mynth",
+  "owner": {
+    "name": "Mynth",
+    "url": "https://mynth.io"
+  },
+  "description": "Claude Code plugins by Mynth",
+  "plugins": [
+    {
+      "name": "mynth",
+      "source": "./plugins/mynth",
+      "description": "Mynth MCP server and skill for image and video generation"
+    }
+  ]
+}

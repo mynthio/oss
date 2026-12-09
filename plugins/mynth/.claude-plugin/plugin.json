@@ -1,0 +1,22 @@
+{
+  "name": "mynth",
+  "displayName": "Mynth",
+  "version": "1.0.0",
+  "description": "Generate, analyze and deliver images and video with Mynth: the Mynth MCP server plus a skill for building with the Mynth SDK and API",
+  "author": { "name": "Mynth", "url": "https://mynth.io" },
+  "homepage": "https://mynth.io",
+  "repository": "https://github.com/mynthio/oss",
+  "license": "MIT",
+  "keywords": ["image-generation", "video-generation", "mcp", "ai"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://mynth.io/docs/sdks/agents/mcp",
+  "supportUrl": "https://github.com/mynthio/oss/issues",
+  "privacyPolicyUrl": "https://mynth.io/legal/privacy",
+  "termsOfServiceUrl": "https://mynth.io/legal/terms",
+  "mcpServers": {
+    "mynth": {
+      "type": "http",
+      "url": "https://api.mynth.io/mcp"
+    }
+  }
+}

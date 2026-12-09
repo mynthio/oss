@@ -1,6 +1,6 @@
 {
   "name": "@mynthio/sdk",
-  "version": "0.0.58",
+  "version": "0.0.59",
   "description": "Official Mynth SDK for image generation and analysis",
   "keywords": [
     "ai",

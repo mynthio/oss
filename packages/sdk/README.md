@@ -852,8 +852,15 @@ console.log(model);
 | Model                             | Resolutions       | Duration (s)     | Inputs                  |
 | --------------------------------- | ----------------- | ---------------- | ----------------------- |
 | `bytedance/seedance-2.0-mini`     | 480p, 720p        | 4–15 (default 5) | first frame, last frame |
+| `bytedance/seedance-2.5-flash`    | 480p, 720p        | 4–30 (default 5) | first frame, last frame |
+| `bytedance/seedance-flash`        | 480p, 720p        | 4–30 (default 5) | first frame, last frame |
+| `bytedance/seedance-mini`         | 480p, 720p        | 4–15 (default 5) | first frame, last frame |
+| `google/gemini-omni-flash`        | 720p, 1080p, 4k   | 3–10 (default 6) | first frame, last frame |
 | `google/gemini-omni-flash-1.1`    | 720p, 1080p, 4k   | 3–10 (default 8) | first frame, last frame |
+| `google/gemini-omni-flash-1.2`    | 720p, 1080p, 4k   | 3–10 (default 6) | first frame, last frame |
 | `prunaai/p-video`                 | 720p, 1080p       | 1–10 (default 5) | first frame             |
+| `sandai/magi`                     | 1080p             | 4–30 (default 5) | first frame, last frame |
+| `sandai/magi-2`                   | 1080p             | 4–30 (default 5) | first frame, last frame |
 | `xai/grok-imagine-video-1.5`      | 480p, 720p, 1080p | 1–15 (default 8) | first frame             |
 | `xai/grok-imagine-video-1.5-lite` | 480p, 720p, 1080p | 1–15 (default 6) | first frame             |
 

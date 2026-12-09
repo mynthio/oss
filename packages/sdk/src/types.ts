@@ -775,8 +775,15 @@ export namespace MynthSDKTypes {
    */
   export type VideoGenerationModelId =
     | "bytedance/seedance-2.0-mini"
+    | "bytedance/seedance-2.5-flash"
+    | "bytedance/seedance-flash"
+    | "bytedance/seedance-mini"
+    | "google/gemini-omni-flash"
     | "google/gemini-omni-flash-1.1"
+    | "google/gemini-omni-flash-1.2"
     | "prunaai/p-video"
+    | "sandai/magi"
+    | "sandai/magi-2"
     | "xai/grok-imagine-video-1.5"
     | "xai/grok-imagine-video-1.5-lite";
 

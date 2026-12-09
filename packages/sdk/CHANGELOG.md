@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.59](https://github.com/mynthio/oss/compare/sdk-v0.0.58...sdk-v0.0.59) (2026-12-09)
+
+
+### Features
+
+* **sdk:** add Nano Banana 3, FLUX 3.1, FLUX 3.1 Fast, MAI Image 2.7 and 2.7 Flash ([#171](https://github.com/mynthio/oss/issues/171)) ([dfd5426](https://github.com/mynthio/oss/commit/dfd54265c0ff0b0d848ada74c5bcffb6d09f845b))
+* **sdk:** add Seedance 2.5 Flash, Gemini Omni Flash 1.2, MAGI-2 and their tracking ids ([#169](https://github.com/mynthio/oss/issues/169)) ([8e0bf64](https://github.com/mynthio/oss/commit/8e0bf64fcc3a9a21fb32c8f9a4b6e45ce6b3041d))
+
 ## [0.0.58](https://github.com/mynthio/oss/compare/sdk-v0.0.57...sdk-v0.0.58) (2026-11-23)
 
 

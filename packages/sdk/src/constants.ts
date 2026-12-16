@@ -503,8 +503,11 @@ export type AvailableVideoModel = {
   resolutions: readonly VideoResolutionTier[];
   /** Tier used when the request omits `resolution` */
   defaultResolution: VideoResolutionTier;
-  /** Accepted duration range in whole seconds, and the default */
-  duration: { default: number; min: number; max: number };
+  /**
+   * Accepted duration range in whole seconds, and the default. `values` is
+   * present when the model takes only those lengths within the range.
+   */
+  duration: { default: number; min: number; max: number; values?: readonly number[] };
   /** Whether the model can generate native audio */
   audio: boolean;
   /**
@@ -516,7 +519,7 @@ export type AvailableVideoModel = {
   maxInputs: number;
 };
 
-export type VideoResolutionTier = "480p" | "720p" | "1080p" | "4k";
+export type VideoResolutionTier = "480p" | "720p" | "1080p" | "2k" | "4k";
 
 export type VideoInputRole = "first_frame" | "last_frame" | "reference";
 
@@ -524,9 +527,47 @@ export type VideoInputRole = "first_frame" | "last_frame" | "reference";
  * List of all available video generation models with their capabilities.
  * Unlike images, video generation has no `auto` model: pick one explicitly.
  */
-// every current model takes a contiguous duration range. A model with
-// a fixed set of durations needs a `values` field here and in the picker.
 export const AVAILABLE_VIDEO_MODELS: readonly AvailableVideoModel[] = [
+  {
+    id: "alibaba/happywan",
+    label: "HappyWan",
+    resolutions: ["480p", "720p", "1080p"],
+    defaultResolution: "720p",
+    duration: { default: 5, min: 2, max: 15 },
+    audio: true,
+    inputs: ["first_frame", "last_frame"],
+    maxInputs: 2,
+  },
+  {
+    id: "alibaba/happywan-prime",
+    label: "HappyWan Prime",
+    resolutions: ["480p", "720p", "1080p"],
+    defaultResolution: "720p",
+    duration: { default: 5, min: 2, max: 15 },
+    audio: true,
+    inputs: ["first_frame", "last_frame"],
+    maxInputs: 2,
+  },
+  {
+    id: "black-forest-labs/flux-3.1-video",
+    label: "FLUX 3.1 Video",
+    resolutions: ["720p", "1080p", "2k", "4k"],
+    defaultResolution: "720p",
+    duration: { default: 5, min: 5, max: 20 },
+    audio: true,
+    inputs: ["first_frame"],
+    maxInputs: 1,
+  },
+  {
+    id: "black-forest-labs/flux-3.1-video-fast",
+    label: "FLUX 3.1 Video Fast",
+    resolutions: ["720p", "1080p", "2k", "4k"],
+    defaultResolution: "720p",
+    duration: { default: 5, min: 5, max: 20 },
+    audio: true,
+    inputs: ["first_frame"],
+    maxInputs: 1,
+  },
   {
     id: "bytedance/seedance-2.0-mini",
     label: "Seedance 2.0 Mini",
@@ -596,6 +637,46 @@ export const AVAILABLE_VIDEO_MODELS: readonly AvailableVideoModel[] = [
     audio: true,
     inputs: ["first_frame", "last_frame"],
     maxInputs: 2,
+  },
+  {
+    id: "klingai/kling-video-4.5-preview",
+    label: "Kling 4.5 Preview",
+    resolutions: ["1080p"],
+    defaultResolution: "1080p",
+    duration: { default: 5, min: 3, max: 15 },
+    audio: true,
+    inputs: ["first_frame", "last_frame"],
+    maxInputs: 2,
+  },
+  {
+    id: "lightricks/ltx-2.3-pro",
+    label: "LTX-2.3 Pro",
+    resolutions: ["720p", "1080p", "2k", "4k"],
+    defaultResolution: "1080p",
+    duration: { default: 6, min: 6, max: 10, values: [6, 8, 10] },
+    audio: true,
+    inputs: ["first_frame", "last_frame"],
+    maxInputs: 2,
+  },
+  {
+    id: "pixverse/pixverse-v6-max",
+    label: "PixVerse V6 Max",
+    resolutions: ["720p", "1080p"],
+    defaultResolution: "720p",
+    duration: { default: 5, min: 1, max: 15 },
+    audio: true,
+    inputs: ["first_frame"],
+    maxInputs: 1,
+  },
+  {
+    id: "pixverse/pixverse-v7",
+    label: "PixVerse V7",
+    resolutions: ["480p", "720p", "1080p", "2k"],
+    defaultResolution: "720p",
+    duration: { default: 5, min: 3, max: 60 },
+    audio: true,
+    inputs: ["first_frame"],
+    maxInputs: 1,
   },
   {
     id: "prunaai/p-video",

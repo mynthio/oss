@@ -779,6 +779,10 @@ export namespace MynthSDKTypes {
    * Video generation always runs on a pinned model; there is no `auto`.
    */
   export type VideoGenerationModelId =
+    | "alibaba/happywan"
+    | "alibaba/happywan-prime"
+    | "black-forest-labs/flux-3.1-video"
+    | "black-forest-labs/flux-3.1-video-fast"
     | "bytedance/seedance-2.0-mini"
     | "bytedance/seedance-2.5-flash"
     | "bytedance/seedance-flash"
@@ -786,6 +790,10 @@ export namespace MynthSDKTypes {
     | "google/gemini-omni-flash"
     | "google/gemini-omni-flash-1.1"
     | "google/gemini-omni-flash-1.2"
+    | "klingai/kling-video-4.5-preview"
+    | "lightricks/ltx-2.3-pro"
+    | "pixverse/pixverse-v6-max"
+    | "pixverse/pixverse-v7"
     | "prunaai/p-video"
     | "sandai/magi"
     | "sandai/magi-2"
@@ -795,7 +803,7 @@ export namespace MynthSDKTypes {
   export type VideoGenerationModel = VideoGenerationModelId;
 
   /** Resolution tier. Each model supports a subset; see `AVAILABLE_VIDEO_MODELS`. */
-  export type VideoGenerationRequestResolution = "480p" | "720p" | "1080p" | "4k";
+  export type VideoGenerationRequestResolution = "480p" | "720p" | "1080p" | "2k" | "4k";
 
   /**
    * A video shape: `auto`, a named shape, or an aspect ratio. The same list

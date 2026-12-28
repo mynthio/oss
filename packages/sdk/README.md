@@ -696,11 +696,14 @@ Current model IDs include:
 - `luma/uni-1`
 - `luma/uni-1-max`
 - `meta/muse-image`
+- `meta/muse-image-2`
 - `microsoft/mai-image-2.7`
 - `microsoft/mai-image-2.7-flash`
 - `minimax/h3-image`
 - `minimax/h3-image-highspeed`
 - `openmoss-team/moss-image`
+- `pruna-ai/p-image-2`
+- `pruna-ai/p-image-2-fast`
 - `openai/gpt-image-2`
 - `purplesmartai/pony-diffusion-v6-xl`
 - `recraft/recraft-v4`

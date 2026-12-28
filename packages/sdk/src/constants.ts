@@ -283,6 +283,11 @@ export const AVAILABLE_MODELS: readonly AvailableModel[] = [
     capabilities: ["inputs"],
   },
   {
+    id: "meta/muse-image-2",
+    label: "Muse Image 2",
+    capabilities: ["inputs"],
+  },
+  {
     id: "microsoft/mai-image-2.6",
     label: "MAI Image 2.6",
     capabilities: ["inputs"],
@@ -326,6 +331,16 @@ export const AVAILABLE_MODELS: readonly AvailableModel[] = [
     id: "purplesmartai/pony-diffusion-v6-xl",
     label: "Pony Diffusion V6 XL",
     capabilities: ["negative_prompt"],
+  },
+  {
+    id: "pruna-ai/p-image-2",
+    label: "P-Image-2",
+    capabilities: ["inputs"],
+  },
+  {
+    id: "pruna-ai/p-image-2-fast",
+    label: "P-Image-2 Fast",
+    capabilities: ["inputs"],
   },
   {
     id: "recraft/recraft-v4",

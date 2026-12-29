@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.37](https://github.com/mynthio/oss/compare/tan-ai-v0.0.36...tan-ai-v0.0.37) (2026-12-29)
+
+
+### Features
+
+* **tan-ai:** magic prompt creativity levels (beta), plus beta notes ([#164](https://github.com/mynthio/oss/issues/164)) ([21e42b9](https://github.com/mynthio/oss/commit/21e42b95f93c018d8cd6152ce9013b9c4f8c8ebb))
+* **tan-ai:** sync image model catalog with Mynth ([#176](https://github.com/mynthio/oss/issues/176)) ([9820a6f](https://github.com/mynthio/oss/commit/9820a6f62b8df7d25b60d535da00b60a923098a9))
+
 ## [0.0.36](https://github.com/mynthio/oss/compare/tan-ai-v0.0.35...tan-ai-v0.0.36) (2026-10-21)
 
 

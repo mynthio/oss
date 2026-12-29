@@ -235,6 +235,7 @@ export namespace MynthSDKTypes {
     | "reve/reve"
     | "reve/reve-remix"
     | "sourceful/riverflow-2.0-pro"
+    | "tencent/hy-image-3.5"
     | "wan/wan2.6-image"
     | "wan/wan2.7-image"
     | "wan/wan2.7-image-pro"

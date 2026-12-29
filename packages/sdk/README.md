@@ -707,6 +707,7 @@ Current model IDs include:
 - `recraft/recraft-v4.1-flash`
 - `recraft/recraft-v4-pro`
 - `sourceful/riverflow-2.0-pro`
+- `tencent/hy-image-3.5`
 - `tongyi-mai/z-image`
 - `tongyi-mai/z-image-turbo`
 - `wan/wan2.6-image`

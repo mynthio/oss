@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.0.59](https://github.com/mynthio/oss/compare/sdk-v0.0.58...sdk-v0.0.59) (2026-12-29)
+
+
+### Features
+
+* **sdk:** add Hy Image 3.5 ([#175](https://github.com/mynthio/oss/issues/175)) ([f144d5f](https://github.com/mynthio/oss/commit/f144d5fb3966c31631b929cb853e519dbdcf7b08))
+* **sdk:** add Muse Image 2, P-Image-2 and P-Image-2 Fast ([#174](https://github.com/mynthio/oss/issues/174)) ([66372d1](https://github.com/mynthio/oss/commit/66372d1e2922714e1787a7764fe3023651711e0c))
+* **sdk:** add Nano Banana 3, FLUX 3.1, FLUX 3.1 Fast, MAI Image 2.7 and 2.7 Flash ([#171](https://github.com/mynthio/oss/issues/171)) ([dfd5426](https://github.com/mynthio/oss/commit/dfd54265c0ff0b0d848ada74c5bcffb6d09f845b))
+* **sdk:** add PixVerse V7, V6 Max, FLUX 3.1 Video, HappyWan, Kling 4.5 Preview, LTX-2.3 Pro and the 2k tier ([#173](https://github.com/mynthio/oss/issues/173)) ([04351e7](https://github.com/mynthio/oss/commit/04351e7c1303e1073369acec765ef71bf8b8ad76))
+* **sdk:** add Seedance 2.5 Flash, Gemini Omni Flash 1.2, MAGI-2 and their tracking ids ([#169](https://github.com/mynthio/oss/issues/169)) ([8e0bf64](https://github.com/mynthio/oss/commit/8e0bf64fcc3a9a21fb32c8f9a4b6e45ce6b3041d))
+
 ## [0.0.58](https://github.com/mynthio/oss/compare/sdk-v0.0.57...sdk-v0.0.58) (2026-11-23)
 
 

@@ -358,6 +358,11 @@ export const AVAILABLE_MODELS: readonly AvailableModel[] = [
     capabilities: ["inputs", "4k"],
   },
   {
+    id: "tencent/hy-image-3.5",
+    label: "Hy Image 3.5",
+    capabilities: ["inputs"],
+  },
+  {
     id: "google/gemini-3.1-flash-lite-image",
     label: "Nano Banana 2 Lite",
     capabilities: ["inputs"],
